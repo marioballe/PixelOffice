@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="PixelOffice.Core.Tests/PixelOffice.Core.Tests.csproj" />
   <Project Path="PixelOffice.Core/PixelOffice.Core.csproj" />
+  <Project Path="PixelOffice.Probe/PixelOffice.Probe.csproj" />
   <Project Path="PixelOffice.Web/PixelOffice.Web.csproj" />
 </Solution>
