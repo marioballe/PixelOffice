@@ -8,7 +8,7 @@ ado_work_item: null
 slug: claude-code-data-sources
 title: Fuentes de datos de Claude Code para PixelOffice
 parent_prd: claude-code-data-sources
-status: draft
+status: in_progress
 priority: medium
 labels: [spike]
 components: []
@@ -52,10 +52,10 @@ Todos los módulos en directo de PixelOffice dependen de datos que hoy no sabemo
 | 03 | Métricas locales del día | Resumen de tokens, modelo y herramientas más usadas, verificable contra las transcripciones | claude-code-data-sources-01 |
 | 04 | Porcentaje de uso, plan y documento de hallazgos | Fuentes de % de uso y plan evaluadas, resultado en el resumen y documento de hallazgos cerrado con recomendaciones | claude-code-data-sources-02, claude-code-data-sources-03 |
 
-## Índice de historias <!-- section: story-index -->
+## �ndice de historias <!-- section: story-index -->
 | ID | Título | Estado | Puntos |
 |---|---|---|---|
-| [claude-code-data-sources-01](./claude-code-data-sources-01.md) | Eventos en directo de las sesiones del día | draft | — |
+| [claude-code-data-sources-01](./claude-code-data-sources-01.md) | Eventos en directo de las sesiones del día | pending_merge | — |
 | [claude-code-data-sources-02](./claude-code-data-sources-02.md) | Subagentes y estado de las sesiones | draft | — |
 | [claude-code-data-sources-03](./claude-code-data-sources-03.md) | Métricas locales del día | draft | — |
 | [claude-code-data-sources-04](./claude-code-data-sources-04.md) | Porcentaje de uso, plan y documento de hallazgos | draft | — |
@@ -66,16 +66,16 @@ La épica está terminada cuando se cumple todo lo siguiente:
 | Hecho | ID | Criterio | Cumplido por |
 |---|---|---|---|
 | [ ] | claude-code-data-sources-EAC-1 | Todas las historias terminadas (verificadas y con commit). | * |
-| [ ] | claude-code-data-sources-EAC-2 | Cada evento nuevo de una transcripción del día aparece en la consola en ≤ 2 segundos. | claude-code-data-sources-01-AC-1 |
-| [ ] | claude-code-data-sources-EAC-3 | La consola muestra todas las sesiones de hoy y ninguna de días anteriores. | claude-code-data-sources-01-AC-2 |
-| [ ] | claude-code-data-sources-EAC-4 | Claude Code no registra errores de bloqueo de fichero con la consola en marcha. | claude-code-data-sources-01-AC-3 |
+| [x] | claude-code-data-sources-EAC-2 | Cada evento nuevo de una transcripción del día aparece en la consola en ≤ 2 segundos. | claude-code-data-sources-01-AC-1 |
+| [x] | claude-code-data-sources-EAC-3 | La consola muestra todas las sesiones de hoy y ninguna de días anteriores. | claude-code-data-sources-01-AC-2 |
+| [x] | claude-code-data-sources-EAC-4 | Claude Code no registra errores de bloqueo de fichero con la consola en marcha. | claude-code-data-sources-01-AC-3 |
 | [ ] | claude-code-data-sources-EAC-5 | Ningún fichero bajo ~/.claude/ cambia por culpa de la consola ni de la investigación de uso. | claude-code-data-sources-01-AC-3, claude-code-data-sources-04-AC-2 |
 | [ ] | claude-code-data-sources-EAC-6 | Cada subagente se muestra vinculado al identificador de su agente padre. | claude-code-data-sources-02-AC-1 |
 | [ ] | claude-code-data-sources-EAC-7 | Los estados activa, ociosa, terminada y esperando atención se muestran correctamente o están documentados como no detectables sin hooks. | claude-code-data-sources-02-AC-3, claude-code-data-sources-02-AC-4 |
 | [ ] | claude-code-data-sources-EAC-8 | El resumen muestra modelo y tokens por sesión y herramientas más usadas, coherentes con las transcripciones. | claude-code-data-sources-03-AC-1, claude-code-data-sources-03-AC-2, claude-code-data-sources-03-AC-3 |
 | [ ] | claude-code-data-sources-EAC-9 | El documento de hallazgos cubre las 6 preguntas con fiabilidad y riesgos de cada fuente. | claude-code-data-sources-01-AC-5, claude-code-data-sources-02-AC-5, claude-code-data-sources-03-AC-4, claude-code-data-sources-04-AC-1, claude-code-data-sources-04-AC-4 |
 | [ ] | claude-code-data-sources-EAC-10 | El documento termina con una recomendación explícita para el % de uso y otra para el plan. | claude-code-data-sources-04-AC-4 |
-| [ ] | claude-code-data-sources-EAC-11 | Los eventos normalizados viven en PixelOffice.Core y la consola no interpreta el JSONL. | claude-code-data-sources-01-AC-4 |
+| [x] | claude-code-data-sources-EAC-11 | Los eventos normalizados viven en PixelOffice.Core y la consola no interpreta el JSONL. | claude-code-data-sources-01-AC-4 |
 
 ## Preguntas abiertas <!-- section: open-questions -->
 - *Heredado de los supuestos del PRD*: Claude Code escribe las transcripciones de forma incremental mientras la sesión está en curso.

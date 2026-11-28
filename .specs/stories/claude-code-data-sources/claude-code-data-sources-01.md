@@ -9,7 +9,7 @@ slug: claude-code-data-sources-01
 title: Eventos en directo de las sesiones del día
 parent_epic: EPIC-claude-code-data-sources
 parent_prd: claude-code-data-sources
-status: in_progress
+status: pending_merge
 priority: medium
 story_points: null
 labels: [spike]
